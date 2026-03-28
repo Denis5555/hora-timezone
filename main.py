@@ -9,7 +9,7 @@ from kivy.core.window import Window
 from kivy.lang import Builder
 from datetime import datetime
 from pytz import timezone
-import pytz
+
 
 # ===caso eu queira saber o formato das timezones:====
 # import pytz
